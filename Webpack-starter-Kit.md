@@ -1,6 +1,6 @@
-This is a sample project with a sample html file with a Webpack dev server.
+This is a sample project you can start with a Webpack dev server
 To install
-* npm install
-* npm start
+` npm install`
+`npm start`
 
 
