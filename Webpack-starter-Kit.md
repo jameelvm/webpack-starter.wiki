@@ -1,5 +1,6 @@
 This is a sample project you can start with a Webpack dev server
-To install
+
+# To install
 ` npm install`
 `npm start`
 
